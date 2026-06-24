@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Negocios Locales — Directorio</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --verde: #2D6A4F;
+    --verde-claro: #B7E4C7;
+    --crema: #F8F5F0;
+    --tierra: #5C3D2E;
+    --texto: #1A1A1A;
+    --texto-suave: #6B6B6B;
+    --borde: #E0D9CF;
+    --blanco: #FFFFFF;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--crema);
+    color: var(--texto);
+    min-height: 100vh;
+  }
+
+  header {
+    background: var(--verde);
+    color: var(--blanco);
+    padding: 60px 24px 50px;
+    text-align: center;
+  }
+
+  header .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--verde-claro);
+    margin-bottom: 16px;
+  }
+
+  header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 14px;
+  }
+
+  header p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.72);
+    max-width: 480px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+
+  .card {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.09);
+  }
+
+  .card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    background: var(--verde-claro);
+  }
+
+  .card-img-placeholder {
+    width: 100%;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+  }
+
+  .card-body {
+    padding: 22px 24px 26px;
+  }
+
+  .card-tag {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--verde);
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  .card-body h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  .card-body p {
+    font-size: 13.5px;
+    color: var(--texto-suave);
+    line-height: 1.6;
+    margin-bottom: 18px;
+  }
+
+  .card-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .card-meta span {
+    font-size: 12.5px;
+    color: var(--texto-suave);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .card-meta span::before {
+    content: '';
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--verde);
+    flex-shrink: 0;
+  }
+
+  .ver-mas {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 18px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--verde);
+    border-top: 1px solid var(--borde);
+    padding-top: 16px;
+    width: 100%;
+  }
+
+  .ver-mas::after {
+    content: '→';
+    transition: transform 0.15s ease;
+  }
+
+  .card:hover .ver-mas::after {
+    transform: translateX(4px);
+  }
+
+  footer {
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 12px;
+    color: var(--texto-suave);
+    border-top: 1px solid var(--borde);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <p class="eyebrow">Proyecto de comercio local</p>
+  <h1>Negocios de<br>nuestro barrio</h1>
+  <p>Descubre los comercios locales que dan vida a nuestra comunidad. Apoya lo de cerca.</p>
+</header>
+
+<main>
+  <div class="grid">
+
+    <a class="card" href="floristeria.html">
+      <div class="card-img-placeholder" style="background:#D4EDDA;">🌸</div>
+      <div class="card-body">
+        <p class="card-tag">Floristería</p>
+        <h2>Flores & Co.</h2>
+        <p>Arte floral artesanal en el corazón del barrio. Ramos para cada ocasión, plantas de interior y decoración floral para eventos.</p>
+        <div class="card-meta">
+          <span>Carrer del Mercat, 12 — Castellón</span>
+          <span>Lun–Sáb 9:00–20:00</span>
+        </div>
+        <span class="ver-mas">Ver ficha completa</span>
+      </div>
+    </a>
+
+    <a class="card" href="peluqueria.html">
+      <div class="card-img-placeholder" style="background:#E8D5F5;">✂️</div>
+      <div class="card-body">
+        <p class="card-tag">Peluquería</p>
+        <h2>Studio Marta</h2>
+        <p>Peluquería creativa con más de 15 años de experiencia. Cortes, color, tratamientos capilares y asesoramiento personalizado.</p>
+        <div class="card-meta">
+          <span>Avinguda del Grau, 47 — Castellón</span>
+          <span>Mar–Sáb 9:30–19:30</span>
+        </div>
+        <span class="ver-mas">Ver ficha completa</span>
+      </div>
+    </a>
+
+    <a class="card" href="carniceria.html">
+      <div class="card-img-placeholder" style="background:#FDEBD0;">🥩</div>
+      <div class="card-body">
+        <p class="card-tag">Carnicería</p>
+        <h2>Carnes Molina</h2>
+        <p>Carnicería familiar desde 1978. Producto fresco de proximidad, embutidos artesanos y atención de toda la vida.</p>
+        <div class="card-meta">
+          <span>Plaça Major, 3 — Castellón</span>
+          <span>Lun–Sáb 8:00–14:00 / 17:00–20:00</span>
+        </div>
+        <span class="ver-mas">Ver ficha completa</span>
+      </div>
+    </a>
+
+  </div>
+</main>
+
+<footer>
+  Proyecto de demostración — Negocios Locales
+</footer>
+
+</body>
+</html>
